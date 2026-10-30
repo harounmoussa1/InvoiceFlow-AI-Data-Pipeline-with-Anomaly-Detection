@@ -8,3 +8,4 @@ data/processed/*
 !data/**/.gitkeep
 .dagster_home/
 tmp*/
+.tmp_dagster_home_*/
