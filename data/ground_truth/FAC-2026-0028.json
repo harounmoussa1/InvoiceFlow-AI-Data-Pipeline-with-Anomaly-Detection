@@ -1,0 +1,23 @@
+{
+  "invoice_number": "FAC-2026-0028",
+  "invoice_date": "2026-08-15",
+  "due_date": "2026-09-14",
+  "vendor_name": "Cousin S.A.",
+  "vendor_tax_id": "2724590/A/M/000",
+  "customer_name": "Jacquot",
+  "currency": "TND",
+  "subtotal": 1307.856,
+  "tax_rate": 0.19,
+  "tax_amount": 248.493,
+  "total": 1556.349,
+  "line_items": [
+    {
+      "description": "Le droit de concrétiser vos projet",
+      "quantity": 12,
+      "unit_price": 108.988,
+      "amount": 1307.856
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

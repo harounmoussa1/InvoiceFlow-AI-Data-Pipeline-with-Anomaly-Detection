@@ -1,0 +1,23 @@
+{
+  "invoice_number": "FAC-2026-0049",
+  "invoice_date": "2026-10-29",
+  "due_date": "2026-11-28",
+  "vendor_name": "Launay",
+  "vendor_tax_id": "7217147/A/M/000",
+  "customer_name": "Marin et Fils",
+  "currency": "TND",
+  "subtotal": 3224.508,
+  "tax_rate": 0.07,
+  "tax_amount": 225.716,
+  "total": 3622.735,
+  "line_items": [
+    {
+      "description": "Le droit de rouler de manière effi",
+      "quantity": 12,
+      "unit_price": 268.709,
+      "amount": 3224.508
+    }
+  ],
+  "anomaly": "wrong_total",
+  "scanned": false
+}

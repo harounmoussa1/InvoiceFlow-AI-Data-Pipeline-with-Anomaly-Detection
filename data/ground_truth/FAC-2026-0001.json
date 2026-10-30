@@ -1,0 +1,53 @@
+{
+  "invoice_number": "FAC-2026-0001",
+  "invoice_date": "2025-11-13",
+  "due_date": "2025-12-13",
+  "vendor_name": "Regnier",
+  "vendor_tax_id": "1445199/A/M/000",
+  "customer_name": "Hoareau SA",
+  "currency": "TND",
+  "subtotal": 4547.83,
+  "tax_rate": 0.07,
+  "tax_amount": 318.348,
+  "total": 4866.178,
+  "line_items": [
+    {
+      "description": "Le confort d'avancer à l'état pur",
+      "quantity": 4,
+      "unit_price": 17.38,
+      "amount": 69.52
+    },
+    {
+      "description": "L'avantage d'atteindre vos buts de",
+      "quantity": 9,
+      "unit_price": 126.221,
+      "amount": 1135.989
+    },
+    {
+      "description": "La possibilité de changer à sa sou",
+      "quantity": 5,
+      "unit_price": 369.553,
+      "amount": 1847.765
+    },
+    {
+      "description": "L'art d'innover plus facilement",
+      "quantity": 18,
+      "unit_price": 48.035,
+      "amount": 864.63
+    },
+    {
+      "description": "L'art d'avancer plus rapidement",
+      "quantity": 14,
+      "unit_price": 20.732,
+      "amount": 290.248
+    },
+    {
+      "description": "L'avantage d'innover de manière sû",
+      "quantity": 3,
+      "unit_price": 113.226,
+      "amount": 339.678
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

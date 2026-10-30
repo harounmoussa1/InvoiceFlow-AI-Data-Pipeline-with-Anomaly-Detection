@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0025",
+  "invoice_date": "2025-11-07",
+  "due_date": "2025-12-07",
+  "vendor_name": "Bruneau",
+  "vendor_tax_id": "5569244/A/M/000",
+  "customer_name": "Chauvin",
+  "currency": "TND",
+  "subtotal": 6956.899,
+  "tax_rate": 0.19,
+  "tax_amount": 1321.811,
+  "total": 8278.71,
+  "line_items": [
+    {
+      "description": "La liberté de rouler de manière sû",
+      "quantity": 17,
+      "unit_price": 8.872,
+      "amount": 150.824
+    },
+    {
+      "description": "Le droit d'avancer sans soucis",
+      "quantity": 18,
+      "unit_price": 153.192,
+      "amount": 2757.456
+    },
+    {
+      "description": "Le droit d'innover de manière sûre",
+      "quantity": 4,
+      "unit_price": 469.77,
+      "amount": 1879.08
+    },
+    {
+      "description": "Le confort d'avancer de manière sû",
+      "quantity": 5,
+      "unit_price": 135.911,
+      "amount": 679.555
+    },
+    {
+      "description": "L'assurance d'avancer sans soucis",
+      "quantity": 4,
+      "unit_price": 372.496,
+      "amount": 1489.984
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

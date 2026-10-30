@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0006",
+  "invoice_date": "2026-05-19",
+  "due_date": "2026-06-18",
+  "vendor_name": "Robert Guérin et Fils",
+  "vendor_tax_id": "8698256/A/M/000",
+  "customer_name": "Rolland SA",
+  "currency": "TND",
+  "subtotal": 13103.263,
+  "tax_rate": 0.07,
+  "tax_amount": 917.228,
+  "total": 14020.491,
+  "line_items": [
+    {
+      "description": "La possibilité d'évoluer plus faci",
+      "quantity": 9,
+      "unit_price": 37.763,
+      "amount": 339.867
+    },
+    {
+      "description": "La possibilité d'évoluer en toute ",
+      "quantity": 19,
+      "unit_price": 438.802,
+      "amount": 8337.238
+    },
+    {
+      "description": "Le pouvoir de louer naturellement",
+      "quantity": 11,
+      "unit_price": 110.25,
+      "amount": 1212.75
+    },
+    {
+      "description": "L'art de rouler sans soucis",
+      "quantity": 16,
+      "unit_price": 200.838,
+      "amount": 3213.408
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0043",
+  "invoice_date": "2026-06-22",
+  "due_date": "2026-07-22",
+  "vendor_name": "Besnard",
+  "vendor_tax_id": "4700025/A/M/000",
+  "customer_name": "Delorme SARL",
+  "currency": "TND",
+  "subtotal": 12152.796,
+  "tax_rate": 0.07,
+  "tax_amount": 850.696,
+  "total": 13003.492,
+  "line_items": [
+    {
+      "description": "La liberté d'atteindre vos buts à ",
+      "quantity": 1,
+      "unit_price": 429.082,
+      "amount": 429.082
+    },
+    {
+      "description": "L'avantage de louer sans soucis",
+      "quantity": 19,
+      "unit_price": 193.289,
+      "amount": 3672.491
+    },
+    {
+      "description": "L'assurance de rouler sans soucis",
+      "quantity": 1,
+      "unit_price": 471.657,
+      "amount": 471.657
+    },
+    {
+      "description": "L'avantage d'innover à l'état pur",
+      "quantity": 10,
+      "unit_price": 377.97,
+      "amount": 3779.7
+    },
+    {
+      "description": "La liberté d'avancer à l'état pur",
+      "quantity": 14,
+      "unit_price": 271.419,
+      "amount": 3799.866
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

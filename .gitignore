@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/inbox/*
+data/processed/*
+!data/**/.gitkeep
+.dagster_home/
+tmp*/

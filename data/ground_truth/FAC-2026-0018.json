@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0018",
+  "invoice_date": "2026-05-05",
+  "due_date": "2026-06-04",
+  "vendor_name": "Morin",
+  "vendor_tax_id": "1247595/A/M/000",
+  "customer_name": "Maillet Ruiz S.A.",
+  "currency": "TND",
+  "subtotal": 7111.518,
+  "tax_rate": 0.07,
+  "tax_amount": 497.806,
+  "total": 7609.324,
+  "line_items": [
+    {
+      "description": "La liberté d'évoluer sans soucis",
+      "quantity": 15,
+      "unit_price": 74.39,
+      "amount": 1115.85
+    },
+    {
+      "description": "Le pouvoir de rouler en toute tran",
+      "quantity": 6,
+      "unit_price": 142.88,
+      "amount": 857.28
+    },
+    {
+      "description": "Le droit de concrétiser vos projet",
+      "quantity": 8,
+      "unit_price": 437.871,
+      "amount": 3502.968
+    },
+    {
+      "description": "La possibilité de concrétiser vos ",
+      "quantity": 3,
+      "unit_price": 224.35,
+      "amount": 673.05
+    },
+    {
+      "description": "La liberté d'avancer en toute tran",
+      "quantity": 18,
+      "unit_price": 53.465,
+      "amount": 962.37
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

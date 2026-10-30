@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0047",
+  "invoice_date": "2026-09-08",
+  "due_date": "2026-10-08",
+  "vendor_name": "Dumont Gimenez SARL",
+  "vendor_tax_id": "1430812/A/M/000",
+  "customer_name": "Masson Peltier SA",
+  "currency": "TND",
+  "subtotal": 9746.287,
+  "tax_rate": 0.19,
+  "tax_amount": 1851.795,
+  "total": 11598.082,
+  "line_items": [
+    {
+      "description": "Le plaisir de concrétiser vos proj",
+      "quantity": 9,
+      "unit_price": 384.615,
+      "amount": 3461.535
+    },
+    {
+      "description": "La liberté de rouler de manière ef",
+      "quantity": 6,
+      "unit_price": 304.917,
+      "amount": 1829.502
+    },
+    {
+      "description": "Le plaisir de changer sans soucis",
+      "quantity": 4,
+      "unit_price": 390.007,
+      "amount": 1560.028
+    },
+    {
+      "description": "L'avantage de rouler en toute tran",
+      "quantity": 6,
+      "unit_price": 482.537,
+      "amount": 2895.222
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

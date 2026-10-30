@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0045",
+  "invoice_date": "2026-07-02",
+  "due_date": "2026-08-01",
+  "vendor_name": "Laurent",
+  "vendor_tax_id": "5232413/A/M/000",
+  "customer_name": "Bourdon",
+  "currency": "TND",
+  "subtotal": 6708.282,
+  "tax_rate": 0.13,
+  "tax_amount": 872.077,
+  "total": 7580.359,
+  "line_items": [
+    {
+      "description": "Le plaisir d'atteindre vos buts de",
+      "quantity": 6,
+      "unit_price": 29.891,
+      "amount": 179.346
+    },
+    {
+      "description": "La possibilité d'avancer naturelle",
+      "quantity": 13,
+      "unit_price": 167.04,
+      "amount": 2171.52
+    },
+    {
+      "description": "La liberté d'innover sans soucis",
+      "quantity": 15,
+      "unit_price": 166.789,
+      "amount": 2501.835
+    },
+    {
+      "description": "La liberté de louer plus rapidemen",
+      "quantity": 13,
+      "unit_price": 142.737,
+      "amount": 1855.581
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

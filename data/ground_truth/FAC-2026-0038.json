@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0038",
+  "invoice_date": "2026-01-06",
+  "due_date": "2026-02-05",
+  "vendor_name": "Muller Baron S.A.R.L.",
+  "vendor_tax_id": "3950888/A/M/000",
+  "customer_name": "Guillou",
+  "currency": "TND",
+  "subtotal": 8402.911,
+  "tax_rate": 0.19,
+  "tax_amount": 1596.553,
+  "total": 9999.464,
+  "line_items": [
+    {
+      "description": "La possibilité d'atteindre vos but",
+      "quantity": 7,
+      "unit_price": 360.581,
+      "amount": 2524.067
+    },
+    {
+      "description": "Le plaisir de concrétiser vos proj",
+      "quantity": 13,
+      "unit_price": 249.717,
+      "amount": 3246.321
+    },
+    {
+      "description": "Le droit d'innover à la pointe",
+      "quantity": 8,
+      "unit_price": 78.048,
+      "amount": 624.384
+    },
+    {
+      "description": "Le pouvoir de concrétiser vos proj",
+      "quantity": 1,
+      "unit_price": 446.867,
+      "amount": 446.867
+    },
+    {
+      "description": "Le droit d'évoluer autrement",
+      "quantity": 4,
+      "unit_price": 390.318,
+      "amount": 1561.272
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

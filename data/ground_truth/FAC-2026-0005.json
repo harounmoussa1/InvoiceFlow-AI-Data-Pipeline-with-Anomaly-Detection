@@ -1,0 +1,53 @@
+{
+  "invoice_number": "FAC-2026-0005",
+  "invoice_date": "2026-10-04",
+  "due_date": "2026-11-03",
+  "vendor_name": "Dupuis",
+  "vendor_tax_id": "4842788/A/M/000",
+  "customer_name": "Guillot S.A.S.",
+  "currency": "TND",
+  "subtotal": 11716.25,
+  "tax_rate": 0.19,
+  "tax_amount": 2226.088,
+  "total": 13942.338,
+  "line_items": [
+    {
+      "description": "La liberté de louer plus rapidemen",
+      "quantity": 3,
+      "unit_price": 306.52,
+      "amount": 919.56
+    },
+    {
+      "description": "Le pouvoir d'évoluer naturellement",
+      "quantity": 6,
+      "unit_price": 269.399,
+      "amount": 1616.394
+    },
+    {
+      "description": "L'assurance d'évoluer à la pointe",
+      "quantity": 8,
+      "unit_price": 85.884,
+      "amount": 687.072
+    },
+    {
+      "description": "Le confort de louer de manière sûr",
+      "quantity": 13,
+      "unit_price": 138.624,
+      "amount": 1802.112
+    },
+    {
+      "description": "La possibilité de rouler sans souc",
+      "quantity": 18,
+      "unit_price": 113.71,
+      "amount": 2046.78
+    },
+    {
+      "description": "Le droit de rouler plus rapidement",
+      "quantity": 11,
+      "unit_price": 422.212,
+      "amount": 4644.332
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

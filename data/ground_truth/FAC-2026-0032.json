@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0032",
+  "invoice_date": "2026-10-15",
+  "due_date": "2026-11-14",
+  "vendor_name": "Ledoux S.A.",
+  "vendor_tax_id": "6262632/A/M/000",
+  "customer_name": "Aubry Peltier SA",
+  "currency": "TND",
+  "subtotal": 12383.81,
+  "tax_rate": 0.07,
+  "tax_amount": 866.867,
+  "total": 13250.677,
+  "line_items": [
+    {
+      "description": "Le confort d'évoluer de manière sû",
+      "quantity": 11,
+      "unit_price": 469.922,
+      "amount": 5169.142
+    },
+    {
+      "description": "Le plaisir de changer plus rapidem",
+      "quantity": 4,
+      "unit_price": 439.134,
+      "amount": 1756.536
+    },
+    {
+      "description": "L'avantage de changer de manière s",
+      "quantity": 9,
+      "unit_price": 93.391,
+      "amount": 840.519
+    },
+    {
+      "description": "Le droit de concrétiser vos projet",
+      "quantity": 9,
+      "unit_price": 23.937,
+      "amount": 215.433
+    },
+    {
+      "description": "L'assurance de rouler sans soucis",
+      "quantity": 20,
+      "unit_price": 220.109,
+      "amount": 4402.18
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

@@ -1,0 +1,53 @@
+{
+  "invoice_number": "FAC-2026-0022",
+  "invoice_date": "2026-10-22",
+  "due_date": "2026-11-21",
+  "vendor_name": "Carlier S.A.S.",
+  "vendor_tax_id": "1156287/A/M/000",
+  "customer_name": "Perez et Fils",
+  "currency": "TND",
+  "subtotal": 17486.146,
+  "tax_rate": 0.19,
+  "tax_amount": 3322.368,
+  "total": 20808.514,
+  "line_items": [
+    {
+      "description": "L'avantage d'atteindre vos buts na",
+      "quantity": 19,
+      "unit_price": 284.787,
+      "amount": 5410.953
+    },
+    {
+      "description": "L'art d'innover de manière sûre",
+      "quantity": 11,
+      "unit_price": 467.68,
+      "amount": 5144.48
+    },
+    {
+      "description": "Le pouvoir de changer naturellemen",
+      "quantity": 7,
+      "unit_price": 336.514,
+      "amount": 2355.598
+    },
+    {
+      "description": "L'assurance d'atteindre vos buts n",
+      "quantity": 11,
+      "unit_price": 123.15,
+      "amount": 1354.65
+    },
+    {
+      "description": "Le pouvoir de louer à l'état pur",
+      "quantity": 13,
+      "unit_price": 69.785,
+      "amount": 907.205
+    },
+    {
+      "description": "Le confort de concrétiser vos proj",
+      "quantity": 10,
+      "unit_price": 231.326,
+      "amount": 2313.26
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0020",
+  "invoice_date": "2026-09-20",
+  "due_date": "2026-10-20",
+  "vendor_name": "Lévy",
+  "vendor_tax_id": "2022698/A/M/000",
+  "customer_name": "Leroux",
+  "currency": "TND",
+  "subtotal": 10564.762,
+  "tax_rate": 0.19,
+  "tax_amount": 2007.305,
+  "total": 12572.067,
+  "line_items": [
+    {
+      "description": "Le confort de rouler de manière sû",
+      "quantity": 10,
+      "unit_price": 214.389,
+      "amount": 2143.89
+    },
+    {
+      "description": "Le pouvoir de changer plus facilem",
+      "quantity": 18,
+      "unit_price": 332.626,
+      "amount": 5987.268
+    },
+    {
+      "description": "Le droit d'évoluer de manière sûre",
+      "quantity": 16,
+      "unit_price": 81.624,
+      "amount": 1305.984
+    },
+    {
+      "description": "La liberté de louer de manière sûr",
+      "quantity": 10,
+      "unit_price": 112.762,
+      "amount": 1127.62
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

@@ -1,0 +1,23 @@
+{
+  "invoice_number": "FAC-2026-0042",
+  "invoice_date": "2026-01-30",
+  "due_date": "2026-03-01",
+  "vendor_name": "Turpin SARL",
+  "vendor_tax_id": "8816912/A/M/000",
+  "customer_name": "Legrand Pichon SARL",
+  "currency": "TND",
+  "subtotal": 2894.668,
+  "tax_rate": 0.07,
+  "tax_amount": 202.627,
+  "total": 3097.295,
+  "line_items": [
+    {
+      "description": "La liberté d'innover naturellement",
+      "quantity": 14,
+      "unit_price": 206.762,
+      "amount": 2894.668
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

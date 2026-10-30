@@ -1,0 +1,17 @@
+dagster
+dagster-webserver
+langchain-core
+langchain-ollama
+pydantic>=2
+pytesseract
+pdf2image
+opencv-python-headless
+numpy
+pillow
+pandas
+sqlalchemy>=2
+psycopg2-binary
+faker
+reportlab
+pytest
+python-dotenv

@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0007",
+  "invoice_date": "2026-01-28",
+  "due_date": "2026-02-27",
+  "vendor_name": "Pichon S.A.S.",
+  "vendor_tax_id": "3564251/A/M/000",
+  "customer_name": "Girard et Fils",
+  "currency": "TND",
+  "subtotal": 14482.716,
+  "tax_rate": 0.19,
+  "tax_amount": 2751.716,
+  "total": 17234.432,
+  "line_items": [
+    {
+      "description": "L'art d'avancer à la pointe",
+      "quantity": 9,
+      "unit_price": 374.772,
+      "amount": 3372.948
+    },
+    {
+      "description": "Le pouvoir de changer plus rapidem",
+      "quantity": 14,
+      "unit_price": 449.422,
+      "amount": 6291.908
+    },
+    {
+      "description": "La liberté d'atteindre vos buts av",
+      "quantity": 13,
+      "unit_price": 184.188,
+      "amount": 2394.444
+    },
+    {
+      "description": "La liberté d'avancer de manière ef",
+      "quantity": 5,
+      "unit_price": 257.216,
+      "amount": 1286.08
+    },
+    {
+      "description": "Le confort d'innover naturellement",
+      "quantity": 3,
+      "unit_price": 379.112,
+      "amount": 1137.336
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

@@ -1,0 +1,53 @@
+{
+  "invoice_number": "FAC-2026-0026",
+  "invoice_date": "2025-12-23",
+  "due_date": "2026-01-22",
+  "vendor_name": "Peron Barbe et Fils",
+  "vendor_tax_id": "3710895/A/M/000",
+  "customer_name": "Chauvet",
+  "currency": "TND",
+  "subtotal": 13908.99,
+  "tax_rate": 0.13,
+  "tax_amount": 1808.169,
+  "total": 15717.159,
+  "line_items": [
+    {
+      "description": "Le plaisir de changer plus rapidem",
+      "quantity": 9,
+      "unit_price": 255.177,
+      "amount": 2296.593
+    },
+    {
+      "description": "La liberté d'avancer de manière sû",
+      "quantity": 9,
+      "unit_price": 453.142,
+      "amount": 4078.278
+    },
+    {
+      "description": "L'art d'atteindre vos buts à l'éta",
+      "quantity": 2,
+      "unit_price": 50.688,
+      "amount": 101.376
+    },
+    {
+      "description": "Le plaisir de louer de manière eff",
+      "quantity": 14,
+      "unit_price": 415.527,
+      "amount": 5817.378
+    },
+    {
+      "description": "Le droit d'avancer autrement",
+      "quantity": 2,
+      "unit_price": 6.755,
+      "amount": 13.51
+    },
+    {
+      "description": "La liberté de concrétiser vos proj",
+      "quantity": 5,
+      "unit_price": 320.371,
+      "amount": 1601.855
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

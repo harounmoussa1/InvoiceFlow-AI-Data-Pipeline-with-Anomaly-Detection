@@ -1,0 +1,23 @@
+{
+  "invoice_number": "FAC-2026-0011",
+  "invoice_date": "2026-02-02",
+  "due_date": "2026-03-04",
+  "vendor_name": "Bernier S.A.S.",
+  "vendor_tax_id": "5017343/A/M/000",
+  "customer_name": "Maillard Carre S.A.S.",
+  "currency": "TND",
+  "subtotal": 5279.604,
+  "tax_rate": 0.13,
+  "tax_amount": 686.349,
+  "total": 6264.251,
+  "line_items": [
+    {
+      "description": "La liberté d'avancer plus facileme",
+      "quantity": 12,
+      "unit_price": 439.967,
+      "amount": 5279.604
+    }
+  ],
+  "anomaly": "wrong_total",
+  "scanned": false
+}

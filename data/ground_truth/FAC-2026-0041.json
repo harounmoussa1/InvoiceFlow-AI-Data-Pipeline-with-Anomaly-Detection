@@ -1,0 +1,35 @@
+{
+  "invoice_number": "FAC-2026-0041",
+  "invoice_date": "2026-03-28",
+  "due_date": "2026-04-27",
+  "vendor_name": "Picard Roger SA",
+  "vendor_tax_id": "7426265/A/M/000",
+  "customer_name": "Legendre",
+  "currency": "TND",
+  "subtotal": 6254.005,
+  "tax_rate": 0.19,
+  "tax_amount": 1188.261,
+  "total": 7442.266,
+  "line_items": [
+    {
+      "description": "Le droit d'évoluer à sa source",
+      "quantity": 8,
+      "unit_price": 139.499,
+      "amount": 1115.992
+    },
+    {
+      "description": "L'assurance de louer avant-tout",
+      "quantity": 11,
+      "unit_price": 447.048,
+      "amount": 4917.528
+    },
+    {
+      "description": "Le confort de changer à la pointe",
+      "quantity": 3,
+      "unit_price": 73.495,
+      "amount": 220.485
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

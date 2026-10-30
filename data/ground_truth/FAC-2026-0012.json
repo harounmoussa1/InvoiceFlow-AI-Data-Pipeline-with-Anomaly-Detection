@@ -1,0 +1,23 @@
+{
+  "invoice_number": "FAC-2026-0012",
+  "invoice_date": "2026-06-18",
+  "due_date": "2026-07-18",
+  "vendor_name": "Bodin",
+  "vendor_tax_id": "9937326/A/M/000",
+  "customer_name": "Deschamps",
+  "currency": "TND",
+  "subtotal": 1101.882,
+  "tax_rate": 0.19,
+  "tax_amount": 209.358,
+  "total": 1311.24,
+  "line_items": [
+    {
+      "description": "L'art de changer à l'état pur",
+      "quantity": 3,
+      "unit_price": 367.294,
+      "amount": 1101.882
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

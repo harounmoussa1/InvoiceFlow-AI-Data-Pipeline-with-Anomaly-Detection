@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0040",
+  "invoice_date": "2025-11-23",
+  "due_date": "2025-12-23",
+  "vendor_name": "Dumas",
+  "vendor_tax_id": "9130188/A/M/000",
+  "customer_name": "Gay SA",
+  "currency": "TND",
+  "subtotal": 12705.772,
+  "tax_rate": 0.07,
+  "tax_amount": 889.404,
+  "total": 13595.176,
+  "line_items": [
+    {
+      "description": "Le plaisir de concrétiser vos proj",
+      "quantity": 6,
+      "unit_price": 373.109,
+      "amount": 2238.654
+    },
+    {
+      "description": "L'art d'atteindre vos buts à l'éta",
+      "quantity": 16,
+      "unit_price": 227.785,
+      "amount": 3644.56
+    },
+    {
+      "description": "L'art d'atteindre vos buts avant-t",
+      "quantity": 8,
+      "unit_price": 420.732,
+      "amount": 3365.856
+    },
+    {
+      "description": "La possibilité de rouler sans souc",
+      "quantity": 9,
+      "unit_price": 384.078,
+      "amount": 3456.702
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

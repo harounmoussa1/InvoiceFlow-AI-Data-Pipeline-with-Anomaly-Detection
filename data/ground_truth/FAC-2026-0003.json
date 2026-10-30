@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0003",
+  "invoice_date": "2026-05-03",
+  "due_date": "2026-06-02",
+  "vendor_name": "Faivre SA",
+  "vendor_tax_id": "4226067/A/M/000",
+  "customer_name": "Brunet et Fils",
+  "currency": "TND",
+  "subtotal": 21290.855,
+  "tax_rate": 0.13,
+  "tax_amount": 2767.811,
+  "total": 24058.666,
+  "line_items": [
+    {
+      "description": "Le pouvoir d'innover plus rapideme",
+      "quantity": 9,
+      "unit_price": 404.528,
+      "amount": 3640.752
+    },
+    {
+      "description": "Le pouvoir de concrétiser vos proj",
+      "quantity": 15,
+      "unit_price": 270.433,
+      "amount": 4056.495
+    },
+    {
+      "description": "Le confort de changer à sa source",
+      "quantity": 13,
+      "unit_price": 44.006,
+      "amount": 572.078
+    },
+    {
+      "description": "L'avantage d'atteindre vos buts sa",
+      "quantity": 10,
+      "unit_price": 415.555,
+      "amount": 4155.55
+    },
+    {
+      "description": "L'art de changer plus facilement",
+      "quantity": 20,
+      "unit_price": 443.299,
+      "amount": 8865.98
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

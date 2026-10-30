@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0048",
+  "invoice_date": "2026-03-10",
+  "due_date": "2026-04-09",
+  "vendor_name": "Sauvage S.A.S.",
+  "vendor_tax_id": "3030966/A/M/000",
+  "customer_name": "Bonneau Bertrand et Fils",
+  "currency": "TND",
+  "subtotal": 11124.168,
+  "tax_rate": 0.07,
+  "tax_amount": 778.692,
+  "total": 11902.86,
+  "line_items": [
+    {
+      "description": "L'avantage de louer de manière eff",
+      "quantity": 13,
+      "unit_price": 471.028,
+      "amount": 6123.364
+    },
+    {
+      "description": "L'assurance de rouler plus facilem",
+      "quantity": 7,
+      "unit_price": 42.618,
+      "amount": 298.326
+    },
+    {
+      "description": "La possibilité d'avancer à sa sour",
+      "quantity": 8,
+      "unit_price": 55.441,
+      "amount": 443.528
+    },
+    {
+      "description": "Le droit de concrétiser vos projet",
+      "quantity": 10,
+      "unit_price": 425.895,
+      "amount": 4258.95
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

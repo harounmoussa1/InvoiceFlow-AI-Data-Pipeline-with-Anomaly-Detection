@@ -1,0 +1,12 @@
+[project]
+name = "invoiceflow"
+version = "0.1.0"
+description = "Local LLM pipeline that turns PDF invoices into validated, queryable data."
+requires-python = ">=3.11"
+
+[tool.dagster]
+module_name = "invoiceflow.pipeline.definitions"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

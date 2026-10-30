@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0037",
+  "invoice_date": "2026-04-24",
+  "due_date": "2026-05-24",
+  "vendor_name": "Lombard S.A.S.",
+  "vendor_tax_id": "2221854/A/M/000",
+  "customer_name": "Lacombe Leroux SARL",
+  "currency": "TND",
+  "subtotal": 10523.6,
+  "tax_rate": 0.07,
+  "tax_amount": 736.652,
+  "total": 11260.252,
+  "line_items": [
+    {
+      "description": "Le droit d'avancer avant-tout",
+      "quantity": 11,
+      "unit_price": 51.227,
+      "amount": 563.497
+    },
+    {
+      "description": "L'art d'avancer de manière sûre",
+      "quantity": 8,
+      "unit_price": 338.034,
+      "amount": 2704.272
+    },
+    {
+      "description": "La possibilité de rouler à l'état ",
+      "quantity": 8,
+      "unit_price": 404.249,
+      "amount": 3233.992
+    },
+    {
+      "description": "L'avantage de concrétiser vos proj",
+      "quantity": 5,
+      "unit_price": 17.091,
+      "amount": 85.455
+    },
+    {
+      "description": "L'assurance de concrétiser vos pro",
+      "quantity": 8,
+      "unit_price": 492.048,
+      "amount": 3936.384
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

@@ -1,0 +1,29 @@
+{
+  "invoice_number": "FAC-2026-0016",
+  "invoice_date": "2026-07-22",
+  "due_date": "2026-08-21",
+  "vendor_name": "Nguyen",
+  "vendor_tax_id": "8935169/A/M/000",
+  "customer_name": "Collin S.A.S.",
+  "currency": "TND",
+  "subtotal": 6783.167,
+  "tax_rate": 0.19,
+  "tax_amount": 1288.802,
+  "total": 8071.969,
+  "line_items": [
+    {
+      "description": "L'avantage d'innover de manière ef",
+      "quantity": 18,
+      "unit_price": 70.494,
+      "amount": 1268.892
+    },
+    {
+      "description": "L'avantage d'atteindre vos buts av",
+      "quantity": 19,
+      "unit_price": 290.225,
+      "amount": 5514.275
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

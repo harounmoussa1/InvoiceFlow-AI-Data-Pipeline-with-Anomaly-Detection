@@ -1,0 +1,23 @@
+{
+  "invoice_number": "FAC-2026-0050",
+  "invoice_date": "2026-06-08",
+  "due_date": "2026-07-08",
+  "vendor_name": "Marchand SARL",
+  "vendor_tax_id": "8273315/A/M/000",
+  "customer_name": "Weber",
+  "currency": "TND",
+  "subtotal": 5768.756,
+  "tax_rate": 0.19,
+  "tax_amount": 1096.064,
+  "total": 6864.82,
+  "line_items": [
+    {
+      "description": "Le plaisir d'avancer avant-tout",
+      "quantity": 14,
+      "unit_price": 412.054,
+      "amount": 5768.756
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

@@ -1,0 +1,53 @@
+{
+  "invoice_number": "FAC-2026-0002",
+  "invoice_date": "2026-06-18",
+  "due_date": "2026-07-18",
+  "vendor_name": "Goncalves Pinto S.A.R.L.",
+  "vendor_tax_id": "2714803/A/M/000",
+  "customer_name": "Riou",
+  "currency": "TND",
+  "subtotal": 15682.051,
+  "tax_rate": 0.13,
+  "tax_amount": 2038.667,
+  "total": 18606.754,
+  "line_items": [
+    {
+      "description": "La liberté de louer sans soucis",
+      "quantity": 18,
+      "unit_price": 212.662,
+      "amount": 3827.916
+    },
+    {
+      "description": "Le plaisir de rouler à l'état pur",
+      "quantity": 15,
+      "unit_price": 296.687,
+      "amount": 4450.305
+    },
+    {
+      "description": "Le plaisir d'atteindre vos buts en",
+      "quantity": 1,
+      "unit_price": 380.61,
+      "amount": 380.61
+    },
+    {
+      "description": "La liberté de louer plus facilemen",
+      "quantity": 6,
+      "unit_price": 350.579,
+      "amount": 2103.474
+    },
+    {
+      "description": "L'art de changer à l'état pur",
+      "quantity": 11,
+      "unit_price": 142.546,
+      "amount": 1568.006
+    },
+    {
+      "description": "La liberté d'avancer sans soucis",
+      "quantity": 7,
+      "unit_price": 478.82,
+      "amount": 3351.74
+    }
+  ],
+  "anomaly": "wrong_total",
+  "scanned": true
+}

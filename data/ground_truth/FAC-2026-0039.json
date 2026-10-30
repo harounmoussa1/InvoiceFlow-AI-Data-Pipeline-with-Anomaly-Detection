@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0039",
+  "invoice_date": "2026-04-30",
+  "due_date": "2026-05-30",
+  "vendor_name": "Roussel",
+  "vendor_tax_id": "9468772/A/M/000",
+  "customer_name": "Roussel",
+  "currency": "TND",
+  "subtotal": 11912.875,
+  "tax_rate": 0.13,
+  "tax_amount": 1548.674,
+  "total": 13461.549,
+  "line_items": [
+    {
+      "description": "Le droit de concrétiser vos projet",
+      "quantity": 2,
+      "unit_price": 280.916,
+      "amount": 561.832
+    },
+    {
+      "description": "La possibilité d'atteindre vos but",
+      "quantity": 4,
+      "unit_price": 230.949,
+      "amount": 923.796
+    },
+    {
+      "description": "Le droit d'atteindre vos buts autr",
+      "quantity": 15,
+      "unit_price": 335.451,
+      "amount": 5031.765
+    },
+    {
+      "description": "Le droit de rouler plus facilement",
+      "quantity": 18,
+      "unit_price": 299.749,
+      "amount": 5395.482
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

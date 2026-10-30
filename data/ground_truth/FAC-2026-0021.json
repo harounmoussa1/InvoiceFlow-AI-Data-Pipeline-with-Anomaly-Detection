@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0021",
+  "invoice_date": "2026-03-29",
+  "due_date": "2026-04-28",
+  "vendor_name": "Allard",
+  "vendor_tax_id": "5130808/A/M/000",
+  "customer_name": "Legros",
+  "currency": "TND",
+  "subtotal": 5059.078,
+  "tax_rate": 0.07,
+  "tax_amount": 354.135,
+  "total": 5413.213,
+  "line_items": [
+    {
+      "description": "Le droit d'innover de manière sûre",
+      "quantity": 17,
+      "unit_price": 82.929,
+      "amount": 1409.793
+    },
+    {
+      "description": "La liberté d'innover de manière sû",
+      "quantity": 17,
+      "unit_price": 44.655,
+      "amount": 759.135
+    },
+    {
+      "description": "La liberté de changer en toute tra",
+      "quantity": 6,
+      "unit_price": 38.918,
+      "amount": 233.508
+    },
+    {
+      "description": "L'art de louer à la pointe",
+      "quantity": 3,
+      "unit_price": 339.23,
+      "amount": 1017.69
+    },
+    {
+      "description": "Le confort de changer plus rapidem",
+      "quantity": 8,
+      "unit_price": 204.869,
+      "amount": 1638.952
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

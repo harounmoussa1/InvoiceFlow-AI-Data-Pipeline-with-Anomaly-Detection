@@ -1,0 +1,35 @@
+{
+  "invoice_number": "FAC-2026-0004",
+  "invoice_date": "2026-09-09",
+  "due_date": "2026-10-09",
+  "vendor_name": "Bazin et Fils",
+  "vendor_tax_id": "3728882/A/M/000",
+  "customer_name": "Normand S.A.S.",
+  "currency": "TND",
+  "subtotal": 6852.754,
+  "tax_rate": 0.13,
+  "tax_amount": 890.858,
+  "total": 7743.612,
+  "line_items": [
+    {
+      "description": "La liberté d'atteindre vos buts sa",
+      "quantity": 3,
+      "unit_price": 428.382,
+      "amount": 1285.146
+    },
+    {
+      "description": "Le pouvoir d'atteindre vos buts sa",
+      "quantity": 4,
+      "unit_price": 193.162,
+      "amount": 772.648
+    },
+    {
+      "description": "La possibilité d'innover à la poin",
+      "quantity": 15,
+      "unit_price": 319.664,
+      "amount": 4794.96
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

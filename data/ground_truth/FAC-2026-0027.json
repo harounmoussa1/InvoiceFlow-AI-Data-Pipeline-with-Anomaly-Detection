@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0027",
+  "invoice_date": "2026-10-10",
+  "due_date": "2026-11-09",
+  "vendor_name": "Guillot et Fils",
+  "vendor_tax_id": "8210624/A/M/000",
+  "customer_name": "Camus",
+  "currency": "TND",
+  "subtotal": 6490.005,
+  "tax_rate": 0.19,
+  "tax_amount": 1233.101,
+  "total": 7723.106,
+  "line_items": [
+    {
+      "description": "L'avantage d'atteindre vos buts av",
+      "quantity": 18,
+      "unit_price": 9.787,
+      "amount": 176.166
+    },
+    {
+      "description": "Le droit de louer plus facilement",
+      "quantity": 3,
+      "unit_price": 472.8,
+      "amount": 1418.4
+    },
+    {
+      "description": "L'art d'innover sans soucis",
+      "quantity": 5,
+      "unit_price": 275.067,
+      "amount": 1375.335
+    },
+    {
+      "description": "La possibilité de rouler à la poin",
+      "quantity": 12,
+      "unit_price": 293.342,
+      "amount": 3520.104
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

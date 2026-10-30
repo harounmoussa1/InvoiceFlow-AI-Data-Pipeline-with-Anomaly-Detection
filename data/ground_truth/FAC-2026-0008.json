@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0008",
+  "invoice_date": "2026-01-16",
+  "due_date": "2026-02-15",
+  "vendor_name": "Delorme et Fils",
+  "vendor_tax_id": "2921859/A/M/000",
+  "customer_name": "Letellier SARL",
+  "currency": "TND",
+  "subtotal": 16391.693,
+  "tax_rate": 0.19,
+  "tax_amount": 3114.422,
+  "total": 19506.115,
+  "line_items": [
+    {
+      "description": "Le plaisir de changer plus facilem",
+      "quantity": 20,
+      "unit_price": 36.446,
+      "amount": 728.92
+    },
+    {
+      "description": "Le pouvoir d'innover de manière sû",
+      "quantity": 13,
+      "unit_price": 299.965,
+      "amount": 3899.545
+    },
+    {
+      "description": "L'assurance d'atteindre vos buts à",
+      "quantity": 15,
+      "unit_price": 266.912,
+      "amount": 4003.68
+    },
+    {
+      "description": "Le confort de changer en toute tra",
+      "quantity": 18,
+      "unit_price": 431.086,
+      "amount": 7759.548
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

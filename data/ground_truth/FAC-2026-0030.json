@@ -1,0 +1,29 @@
+{
+  "invoice_number": "FAC-2026-0030",
+  "invoice_date": "2025-11-03",
+  "due_date": "2025-12-03",
+  "vendor_name": "Paris Lambert SA",
+  "vendor_tax_id": "8896868/A/M/000",
+  "customer_name": "Rocher",
+  "currency": "TND",
+  "subtotal": 1531.659,
+  "tax_rate": 0.19,
+  "tax_amount": 291.015,
+  "total": 1822.674,
+  "line_items": [
+    {
+      "description": "Le plaisir de changer en toute tra",
+      "quantity": 9,
+      "unit_price": 83.803,
+      "amount": 754.227
+    },
+    {
+      "description": "L'art d'évoluer en toute tranquili",
+      "quantity": 4,
+      "unit_price": 194.358,
+      "amount": 777.432
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

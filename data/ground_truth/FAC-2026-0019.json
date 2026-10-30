@@ -1,0 +1,29 @@
+{
+  "invoice_number": "FAC-2026-0019",
+  "invoice_date": "2026-03-29",
+  "due_date": "2026-04-28",
+  "vendor_name": "Wagner Grenier S.A.R.L.",
+  "vendor_tax_id": "1983738/A/M/000",
+  "customer_name": "Alexandre",
+  "currency": "TND",
+  "subtotal": 3009.93,
+  "tax_rate": 0.13,
+  "tax_amount": 391.291,
+  "total": 3401.221,
+  "line_items": [
+    {
+      "description": "Le confort de rouler de manière ef",
+      "quantity": 6,
+      "unit_price": 206.175,
+      "amount": 1237.05
+    },
+    {
+      "description": "Le droit d'avancer naturellement",
+      "quantity": 16,
+      "unit_price": 110.805,
+      "amount": 1772.88
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

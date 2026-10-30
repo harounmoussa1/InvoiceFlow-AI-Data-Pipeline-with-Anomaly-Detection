@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0036",
+  "invoice_date": "2026-07-09",
+  "due_date": "2026-08-08",
+  "vendor_name": "Dupré",
+  "vendor_tax_id": "3846949/A/M/000",
+  "customer_name": "Samson",
+  "currency": "TND",
+  "subtotal": 17545.886,
+  "tax_rate": 0.07,
+  "tax_amount": 1228.212,
+  "total": 18774.098,
+  "line_items": [
+    {
+      "description": "L'avantage d'atteindre vos buts à ",
+      "quantity": 19,
+      "unit_price": 305.297,
+      "amount": 5800.643
+    },
+    {
+      "description": "Le plaisir de concrétiser vos proj",
+      "quantity": 11,
+      "unit_price": 235.169,
+      "amount": 2586.859
+    },
+    {
+      "description": "L'art de louer à l'état pur",
+      "quantity": 15,
+      "unit_price": 339.435,
+      "amount": 5091.525
+    },
+    {
+      "description": "Le confort de louer autrement",
+      "quantity": 17,
+      "unit_price": 239.227,
+      "amount": 4066.859
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

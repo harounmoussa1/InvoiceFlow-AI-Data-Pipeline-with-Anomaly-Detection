@@ -1,0 +1,23 @@
+{
+  "invoice_number": "FAC-2026-0033",
+  "invoice_date": "2026-04-11",
+  "due_date": "2026-05-11",
+  "vendor_name": "Klein",
+  "vendor_tax_id": "5273534/A/M/000",
+  "customer_name": "Grondin SARL",
+  "currency": "TND",
+  "subtotal": 5853.315,
+  "tax_rate": 0.19,
+  "tax_amount": 1112.13,
+  "total": 7313.717,
+  "line_items": [
+    {
+      "description": "Le confort de rouler autrement",
+      "quantity": 13,
+      "unit_price": 450.255,
+      "amount": 5853.315
+    }
+  ],
+  "anomaly": "wrong_total",
+  "scanned": false
+}

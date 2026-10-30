@@ -1,0 +1,53 @@
+{
+  "invoice_number": "FAC-2026-0046",
+  "invoice_date": "2026-04-09",
+  "due_date": "2026-05-09",
+  "vendor_name": "Étienne Perrin et Fils",
+  "vendor_tax_id": "3117636/A/M/000",
+  "customer_name": "Devaux",
+  "currency": "TND",
+  "subtotal": 5019.809,
+  "tax_rate": 0.19,
+  "tax_amount": 953.764,
+  "total": 5973.573,
+  "line_items": [
+    {
+      "description": "La liberté d'avancer à l'état pur",
+      "quantity": 18,
+      "unit_price": 30.782,
+      "amount": 554.076
+    },
+    {
+      "description": "L'assurance d'atteindre vos buts p",
+      "quantity": 12,
+      "unit_price": 115.99,
+      "amount": 1391.88
+    },
+    {
+      "description": "Le pouvoir de concrétiser vos proj",
+      "quantity": 3,
+      "unit_price": 391.71,
+      "amount": 1175.13
+    },
+    {
+      "description": "L'avantage d'évoluer autrement",
+      "quantity": 2,
+      "unit_price": 378.345,
+      "amount": 756.69
+    },
+    {
+      "description": "Le droit d'atteindre vos buts en t",
+      "quantity": 8,
+      "unit_price": 103.684,
+      "amount": 829.472
+    },
+    {
+      "description": "L'art de changer naturellement",
+      "quantity": 1,
+      "unit_price": 312.561,
+      "amount": 312.561
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

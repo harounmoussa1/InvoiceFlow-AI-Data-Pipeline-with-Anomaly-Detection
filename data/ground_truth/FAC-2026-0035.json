@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0035",
+  "invoice_date": "2025-11-12",
+  "due_date": "2025-12-12",
+  "vendor_name": "Lelièvre Paul et Fils",
+  "vendor_tax_id": "7812810/A/M/000",
+  "customer_name": "Lopes",
+  "currency": "TND",
+  "subtotal": 10567.803,
+  "tax_rate": 0.13,
+  "tax_amount": 1373.814,
+  "total": 11941.617,
+  "line_items": [
+    {
+      "description": "Le pouvoir d'innover à la pointe",
+      "quantity": 10,
+      "unit_price": 279.434,
+      "amount": 2794.34
+    },
+    {
+      "description": "Le droit d'avancer sans soucis",
+      "quantity": 7,
+      "unit_price": 213.121,
+      "amount": 1491.847
+    },
+    {
+      "description": "Le pouvoir de louer sans soucis",
+      "quantity": 13,
+      "unit_price": 340.272,
+      "amount": 4423.536
+    },
+    {
+      "description": "La liberté d'innover sans soucis",
+      "quantity": 6,
+      "unit_price": 309.68,
+      "amount": 1858.08
+    }
+  ],
+  "anomaly": null,
+  "scanned": true
+}

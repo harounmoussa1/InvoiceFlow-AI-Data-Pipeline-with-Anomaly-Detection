@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0029",
+  "invoice_date": "2025-12-11",
+  "due_date": "2026-01-10",
+  "vendor_name": "Olivier Fabre et Fils",
+  "vendor_tax_id": "7907400/A/M/000",
+  "customer_name": "Baron",
+  "currency": "TND",
+  "subtotal": 13725.25,
+  "tax_rate": 0.13,
+  "tax_amount": 1784.283,
+  "total": 15509.533,
+  "line_items": [
+    {
+      "description": "L'assurance de louer naturellement",
+      "quantity": 20,
+      "unit_price": 375.991,
+      "amount": 7519.82
+    },
+    {
+      "description": "Le pouvoir de louer avant-tout",
+      "quantity": 8,
+      "unit_price": 432.98,
+      "amount": 3463.84
+    },
+    {
+      "description": "L'assurance d'innover en toute tra",
+      "quantity": 6,
+      "unit_price": 441.301,
+      "amount": 2647.806
+    },
+    {
+      "description": "Le plaisir de changer avant-tout",
+      "quantity": 1,
+      "unit_price": 93.784,
+      "amount": 93.784
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

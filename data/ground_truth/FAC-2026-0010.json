@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0010",
+  "invoice_date": "2026-04-07",
+  "due_date": "2026-05-07",
+  "vendor_name": "Raymond",
+  "vendor_tax_id": "1009594/A/M/000",
+  "customer_name": "Martineau S.A.S.",
+  "currency": "TND",
+  "subtotal": 13751.761,
+  "tax_rate": 0.07,
+  "tax_amount": 962.623,
+  "total": 14714.384,
+  "line_items": [
+    {
+      "description": "L'assurance d'atteindre vos buts p",
+      "quantity": 4,
+      "unit_price": 435.907,
+      "amount": 1743.628
+    },
+    {
+      "description": "Le droit de louer de manière sûre",
+      "quantity": 10,
+      "unit_price": 421.626,
+      "amount": 4216.26
+    },
+    {
+      "description": "Le plaisir de changer à la pointe",
+      "quantity": 17,
+      "unit_price": 306.44,
+      "amount": 5209.48
+    },
+    {
+      "description": "Le confort de louer plus rapidemen",
+      "quantity": 5,
+      "unit_price": 190.087,
+      "amount": 950.435
+    },
+    {
+      "description": "L'art d'innover plus facilement",
+      "quantity": 6,
+      "unit_price": 271.993,
+      "amount": 1631.958
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

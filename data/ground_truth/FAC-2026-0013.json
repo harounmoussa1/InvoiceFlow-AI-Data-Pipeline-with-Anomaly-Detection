@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0013",
+  "invoice_date": "2026-01-28",
+  "due_date": "2026-02-27",
+  "vendor_name": "Monnier S.A.S.",
+  "vendor_tax_id": "7264956/A/M/000",
+  "customer_name": "Legendre",
+  "currency": "TND",
+  "subtotal": 17334.119,
+  "tax_rate": 0.07,
+  "tax_amount": 1213.388,
+  "total": 18547.507,
+  "line_items": [
+    {
+      "description": "La liberté d'innover plus facileme",
+      "quantity": 6,
+      "unit_price": 136.203,
+      "amount": 817.218
+    },
+    {
+      "description": "La possibilité d'atteindre vos but",
+      "quantity": 20,
+      "unit_price": 214.453,
+      "amount": 4289.06
+    },
+    {
+      "description": "Le plaisir d'avancer à sa source",
+      "quantity": 7,
+      "unit_price": 464.812,
+      "amount": 3253.684
+    },
+    {
+      "description": "L'avantage d'évoluer autrement",
+      "quantity": 7,
+      "unit_price": 357.91,
+      "amount": 2505.37
+    },
+    {
+      "description": "L'art de changer à l'état pur",
+      "quantity": 13,
+      "unit_price": 497.599,
+      "amount": 6468.787
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

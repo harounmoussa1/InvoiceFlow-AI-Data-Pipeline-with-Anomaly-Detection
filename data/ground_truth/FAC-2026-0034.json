@@ -1,0 +1,47 @@
+{
+  "invoice_number": "FAC-2026-0034",
+  "invoice_date": "2026-07-30",
+  "due_date": "2026-08-29",
+  "vendor_name": "Navarro",
+  "vendor_tax_id": "9508103/A/M/000",
+  "customer_name": "Bigot et Fils",
+  "currency": "TND",
+  "subtotal": 13824.195,
+  "tax_rate": 0.13,
+  "tax_amount": 1797.145,
+  "total": 15621.34,
+  "line_items": [
+    {
+      "description": "Le droit d'avancer à l'état pur",
+      "quantity": 18,
+      "unit_price": 344.994,
+      "amount": 6209.892
+    },
+    {
+      "description": "L'assurance de changer autrement",
+      "quantity": 7,
+      "unit_price": 185.29,
+      "amount": 1297.03
+    },
+    {
+      "description": "La possibilité de changer à l'état",
+      "quantity": 3,
+      "unit_price": 474.693,
+      "amount": 1424.079
+    },
+    {
+      "description": "L'assurance d'évoluer plus rapidem",
+      "quantity": 11,
+      "unit_price": 313.462,
+      "amount": 3448.082
+    },
+    {
+      "description": "Le confort d'innover sans soucis",
+      "quantity": 4,
+      "unit_price": 361.278,
+      "amount": 1445.112
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

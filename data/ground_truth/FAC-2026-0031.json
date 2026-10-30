@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0031",
+  "invoice_date": "2026-08-25",
+  "due_date": "2026-09-24",
+  "vendor_name": "Marin",
+  "vendor_tax_id": "6891254/A/M/000",
+  "customer_name": "Verdier et Fils",
+  "currency": "TND",
+  "subtotal": 8106.986,
+  "tax_rate": 0.13,
+  "tax_amount": 1053.908,
+  "total": 9160.894,
+  "line_items": [
+    {
+      "description": "La liberté de concrétiser vos proj",
+      "quantity": 12,
+      "unit_price": 156.069,
+      "amount": 1872.828
+    },
+    {
+      "description": "L'avantage d'innover naturellement",
+      "quantity": 8,
+      "unit_price": 115.347,
+      "amount": 922.776
+    },
+    {
+      "description": "Le droit de louer plus facilement",
+      "quantity": 7,
+      "unit_price": 202.241,
+      "amount": 1415.687
+    },
+    {
+      "description": "L'assurance de concrétiser vos pro",
+      "quantity": 9,
+      "unit_price": 432.855,
+      "amount": 3895.695
+    }
+  ],
+  "anomaly": null,
+  "scanned": false
+}

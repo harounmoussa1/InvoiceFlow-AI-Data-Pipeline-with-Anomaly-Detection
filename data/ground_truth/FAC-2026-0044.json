@@ -1,0 +1,41 @@
+{
+  "invoice_number": "FAC-2026-0044",
+  "invoice_date": "2026-10-16",
+  "due_date": "2026-11-15",
+  "vendor_name": "Faivre Jean et Fils",
+  "vendor_tax_id": "1454696/A/M/000",
+  "customer_name": "Pascal",
+  "currency": "TND",
+  "subtotal": 20712.537,
+  "tax_rate": 0.13,
+  "tax_amount": 2692.63,
+  "total": 24575.425,
+  "line_items": [
+    {
+      "description": "Le plaisir d'innover avant-tout",
+      "quantity": 11,
+      "unit_price": 336.092,
+      "amount": 3697.012
+    },
+    {
+      "description": "Le confort de changer plus facilem",
+      "quantity": 13,
+      "unit_price": 363.47,
+      "amount": 4725.11
+    },
+    {
+      "description": "L'assurance de concrétiser vos pro",
+      "quantity": 15,
+      "unit_price": 460.173,
+      "amount": 6902.595
+    },
+    {
+      "description": "L'art d'avancer naturellement",
+      "quantity": 20,
+      "unit_price": 269.391,
+      "amount": 5387.82
+    }
+  ],
+  "anomaly": "wrong_total",
+  "scanned": false
+}
