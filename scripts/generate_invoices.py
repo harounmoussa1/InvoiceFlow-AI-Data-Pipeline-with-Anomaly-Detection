@@ -1,7 +1,7 @@
 """Étape 1 : génère 50 factures PDF synthétiques et leur JSON de vérité terrain."""
 import json
 import random
-from datetime import timedelta
+from datetime import date, timedelta
 from pathlib import Path
 
 import numpy as np
@@ -15,6 +15,8 @@ N_INVOICES = 50
 VAT_RATES = [0.19, 0.13, 0.07]  # taux de TVA tunisiens en vigueur (à revérifier)
 ANOMALY_RATE = 0.10
 SCANNED_RATE = 0.30
+# Période fixe (et non relative à aujourd'hui) pour que la génération soit reproductible
+DATE_START, DATE_END = date(2025, 11, 1), date(2026, 10, 30)
 
 fake = Faker('fr_FR')
 random.seed(42)
@@ -33,11 +35,11 @@ def make_invoice(i: int) -> dict:
     subtotal = round(sum(l['amount'] for l in lines), 3)
     rate = random.choice(VAT_RATES)
     tax = round(subtotal * rate, 3)
-    date = fake.date_between(start_date='-1y', end_date='today')
+    inv_date = fake.date_between(start_date=DATE_START, end_date=DATE_END)
     inv = {
         'invoice_number': f'FAC-2026-{i:04d}',
-        'invoice_date': date.isoformat(),
-        'due_date': (date + timedelta(days=30)).isoformat(),
+        'invoice_date': inv_date.isoformat(),
+        'due_date': (inv_date + timedelta(days=30)).isoformat(),
         'vendor_name': fake.company(),
         'vendor_tax_id': f'{random.randint(1000000, 9999999)}/A/M/000',
         'customer_name': fake.company(),
