@@ -1,13 +1,17 @@
 """Évaluation de l'extraction contre la vérité terrain : précision par champ, natif vs scanné.
 
 Usage : python scripts/evaluate.py [--pdf-dir data/processed] [--model qwen2.5:3b]
-Sorties : reports/eval.csv (précision par champ), reports/predictions.jsonl (détail par facture).
+        python scripts/evaluate.py --from-csv   # recharge reports/eval.csv en base, sans LLM
+Sorties : reports/eval.csv (précision par champ), reports/predictions.jsonl (détail par facture),
+          table model_evaluation (lue par Power BI) si la base est joignable.
 """
 import argparse
 import json
 from pathlib import Path
 
 import pandas as pd
+from sqlalchemy import create_engine, text
+from sqlalchemy.exc import OperationalError
 
 from invoiceflow.config import settings
 from invoiceflow.core.extract import build_chain, extract_invoice
@@ -33,6 +37,23 @@ def same_lines(pred_lines: list, truth_lines: list) -> bool:
         return False
     return all(abs(p['quantity'] - t['quantity']) <= TOL and abs(p['amount'] - t['amount']) <= TOL
                for p, t in zip(pred_lines, truth_lines))
+
+
+def save_to_db(report: pd.DataFrame, model: str) -> None:
+    """Écrit le rapport en format long dans model_evaluation (remplace l'évaluation précédente du modèle)."""
+    if not settings.database_url:
+        return
+    long = (report.rename(columns={'natif': 'native', 'scanne': 'scanned', 'global': 'all'})
+            .rename_axis('field').reset_index()
+            .melt(id_vars='field', var_name='pdf_type', value_name='accuracy')
+            .assign(model=model))
+    try:
+        with create_engine(settings.database_url).begin() as conn:
+            conn.execute(text('DELETE FROM model_evaluation WHERE model = :m'), {'m': model})
+            long.to_sql('model_evaluation', conn, if_exists='append', index=False)
+        print(f'model_evaluation : {len(long)} lignes écrites pour {model}')
+    except OperationalError:
+        print('Base non joignable : model_evaluation non mise à jour')
 
 
 def main(pdf_dir: str = 'data/inbox', gt_dir: str = 'data/ground_truth', model: str | None = None) -> None:
@@ -66,6 +87,7 @@ def main(pdf_dir: str = 'data/inbox', gt_dir: str = 'data/ground_truth', model: 
 
     Path('reports').mkdir(exist_ok=True)
     report.round(3).to_csv('reports/eval.csv')
+    save_to_db(report.round(4), model)
     with open('reports/predictions.jsonl', 'w', encoding='utf-8') as fh:
         for inv in invoices:
             fh.write(json.dumps(inv, ensure_ascii=False) + '\n')
@@ -88,5 +110,9 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--pdf-dir', default='data/inbox')
     parser.add_argument('--model', default=None)
+    parser.add_argument('--from-csv', action='store_true', help='recharger reports/eval.csv en base sans relancer le LLM')
     args = parser.parse_args()
-    main(pdf_dir=args.pdf_dir, model=args.model)
+    if args.from_csv:
+        save_to_db(pd.read_csv('reports/eval.csv', index_col='field'), args.model or settings.ollama_model)
+    else:
+        main(pdf_dir=args.pdf_dir, model=args.model)

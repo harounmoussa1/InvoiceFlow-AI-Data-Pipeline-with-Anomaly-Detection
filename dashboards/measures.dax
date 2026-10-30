@@ -1,0 +1,17 @@
+// InvoiceFlow - DAX measures
+// In Power BI: select the table in the Data pane > New measure > paste ONE line at a time.
+
+// ---- Table v_invoices_bi ----
+Nb factures = COUNTROWS(v_invoices_bi)
+Total TTC = SUM(v_invoices_bi[total])
+TVA totale = SUM(v_invoices_bi[tax_amount])
+% valides = DIVIDE(CALCULATE([Nb factures], v_invoices_bi[status] = "valid"), [Nb factures])
+Nb rejetées = CALCULATE([Nb factures], v_invoices_bi[status] = "rejected")
+Score qualité moyen = AVERAGE(v_invoices_bi[quality_score])
+Confiance OCR moyenne = AVERAGE(v_invoices_bi[ocr_confidence])
+Montant bloqué = CALCULATE([Total TTC], v_invoices_bi[status] = "rejected")
+À payer sous 30 j = CALCULATE([Total TTC], v_invoices_bi[days_to_due] >= 0, v_invoices_bi[days_to_due] <= 30)
+Montant échu = CALCULATE([Total TTC], v_invoices_bi[days_to_due] < 0)
+
+// ---- Table model_evaluation ----
+Précision = AVERAGE(model_evaluation[accuracy])

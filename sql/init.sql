@@ -48,3 +48,13 @@ CREATE TABLE IF NOT EXISTS validation_issues (
 
 CREATE INDEX IF NOT EXISTS idx_invoices_vendor ON invoices (vendor_name);
 CREATE INDEX IF NOT EXISTS idx_invoices_date ON invoices (invoice_date);
+
+-- Précision de l'extraction par champ (écrite par scripts/evaluate.py), lue par Power BI
+CREATE TABLE IF NOT EXISTS model_evaluation (
+    model        TEXT NOT NULL,
+    field        TEXT NOT NULL,
+    pdf_type     TEXT NOT NULL CHECK (pdf_type IN ('native', 'scanned', 'all')),
+    accuracy     NUMERIC(5, 4),
+    evaluated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    PRIMARY KEY (model, field, pdf_type)
+);
