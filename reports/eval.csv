@@ -1,0 +1,13 @@
+field,natif,scanne,global
+invoice_number,1.0,1.0,1.0
+invoice_date,1.0,1.0,1.0
+due_date,1.0,1.0,1.0
+vendor_name,1.0,1.0,1.0
+vendor_tax_id,1.0,1.0,1.0
+customer_name,1.0,0.895,0.96
+currency,1.0,1.0,1.0
+subtotal,1.0,1.0,1.0
+tax_rate,1.0,1.0,1.0
+tax_amount,1.0,1.0,1.0
+total,1.0,1.0,1.0
+line_items,1.0,0.947,0.98
