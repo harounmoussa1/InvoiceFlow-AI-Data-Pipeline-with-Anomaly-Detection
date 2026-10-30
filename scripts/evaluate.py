@@ -50,6 +50,7 @@ def main(pdf_dir: str = 'data/inbox', gt_dir: str = 'data/ground_truth', model: 
         for f, ok in [*fields_ok.items(), ('line_items', lines_ok)]:
             rows.append({'field': f, 'scanned': truth['scanned'], 'correct': ok})
         invoices.append({'file': gt_path.stem, 'scanned': truth['scanned'], 'ocr_method': ocr.method,
+                         'ocr_confidence': ocr.mean_confidence,
                          'json_valid': result.invoice is not None, 'latency_s': result.latency_s,
                          'attempts': result.attempts, 'error': result.error,
                          'wrong_fields': [f for f, ok in fields_ok.items() if not ok] + ([] if lines_ok else ['line_items']),
