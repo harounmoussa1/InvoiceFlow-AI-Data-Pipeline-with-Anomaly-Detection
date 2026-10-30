@@ -13,7 +13,7 @@ Tesseract OCR · Ollama (Qwen 2.5) · LangChain · pandas · Dagster · PostgreS
 ```bash
 # Prerequisite: Ollama installed on the host (https://ollama.com)
 ollama pull qwen2.5:3b
-docker compose up -d          # PostgreSQL
+docker compose up -d          # PostgreSQL on localhost:5433
 python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
 python scripts/generate_invoices.py
 dagster dev

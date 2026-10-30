@@ -3,10 +3,29 @@ on: [push, pull_request]
 jobs:
   test:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: invoiceflow
+          POSTGRES_PASSWORD: invoiceflow
+          POSTGRES_DB: invoiceflow
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U invoiceflow"
+          --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql+psycopg2://invoiceflow:invoiceflow@localhost:5432/invoiceflow
+      PGPASSWORD: invoiceflow
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: pip
       - run: pip install -r requirements.txt
-      - run: pytest -q
+      - name: Create tables and views
+        run: |
+          psql -h localhost -U invoiceflow -d invoiceflow -v ON_ERROR_STOP=1 -f sql/init.sql
+          psql -h localhost -U invoiceflow -d invoiceflow -v ON_ERROR_STOP=1 -f sql/views.sql
+      - run: pytest -q -rs

@@ -5,7 +5,7 @@ services:
       POSTGRES_USER: invoiceflow
       POSTGRES_PASSWORD: invoiceflow
       POSTGRES_DB: invoiceflow
-    ports: ["5432:5432"]
+    ports: ["5433:5432"]  # 5432 est pris par un PostgreSQL installé sous Windows
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./sql/init.sql:/docker-entrypoint-initdb.d/01_init.sql
