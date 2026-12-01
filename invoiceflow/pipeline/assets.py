@@ -4,6 +4,7 @@ inbox_files -> ocr_results -> extracted_invoices -> validated_invoices -> invoic
 Dagster ne contient aucune logique métier : il orchestre, journalise et publie des métadonnées.
 """
 import shutil
+import time
 from pathlib import Path
 
 import pandas as pd
@@ -18,6 +19,21 @@ from invoiceflow.core.validate import standardize, validate
 from invoiceflow.pipeline.resources import OllamaResource, PostgresResource
 
 GROUP = 'invoices'
+
+
+def _move_with_retry(src: Path, dst: Path, context: AssetExecutionContext,
+                     attempts: int = 5, delay_s: float = 1.0) -> bool:
+    """Déplace un PDF ; relançable (fichier déjà déplacé) et tolérant aux verrous Windows."""
+    if not src.exists():
+        return True  # déjà déplacé lors d'un run précédent
+    for _ in range(attempts):
+        try:
+            shutil.move(str(src), str(dst))
+            return True
+        except PermissionError:  # fichier ouvert ailleurs (lecteur PDF, antivirus...)
+            time.sleep(delay_s)
+    context.log.warning(f'{src.name} verrouillé, laissé dans {src.parent} (données déjà en base)')
+    return False
 
 
 @asset(group_name=GROUP, description='PDF présents dans le dossier d entrée')
@@ -76,6 +92,9 @@ def validated_invoices(context: AssetExecutionContext, extracted_invoices: list[
         context.add_output_metadata({'count': 0})
         return {'invoices': pd.DataFrame(), 'issues': pd.DataFrame()}
     invoices, issues = validate(standardize(extracted_invoices))
+    for issue in issues.itertuples():
+        log = context.log.error if issue.severity == 'error' else context.log.warning
+        log(f'{issue.file_name} : [{issue.rule}] {issue.message}')
     counts = invoices['status'].value_counts()
     by_rule = issues['rule'].value_counts().to_dict() if not issues.empty else {}
     context.add_output_metadata({
@@ -102,6 +121,11 @@ def invoices_table(context: AssetExecutionContext, validated_invoices: dict,
     # On ne vide l'inbox qu'après une écriture réussie : en cas d'échec, les PDF restent à retraiter
     processed = Path(settings.processed_dir)
     processed.mkdir(parents=True, exist_ok=True)
+    moved, skipped = 0, []
     for path in invoices['path']:
-        shutil.move(path, processed / Path(path).name)
-    context.add_output_metadata({'rows_written': written})
+        if _move_with_retry(Path(path), processed / Path(path).name, context):
+            moved += 1
+        else:
+            skipped.append(Path(path).name)
+    context.add_output_metadata({'rows_written': written, 'pdf_moved': moved,
+                                 'pdf_not_moved': MetadataValue.json(skipped)})
